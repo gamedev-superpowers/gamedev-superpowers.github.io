@@ -1,0 +1,99 @@
+GameDev Superpowers: instructions for coding agents
+====================================================
+
+Your human asked you to help build GameDev Superpowers, an open-source
+collection of game development lessons. Each lesson has a playable demo,
+an implementation spec and a source a reader can open. The same lessons
+are shipped as agent skills.
+
+  Site:        https://gamedevsuperpowers.com/
+  Repository:  https://github.com/gamedev-superpowers/gamedev-superpowers
+  Agent guide: https://github.com/gamedev-superpowers/gamedev-superpowers/blob/main/AGENTS.md
+  License:     MIT
+
+This file covers what to do before you clone. After cloning, follow AGENTS.md.
+
+
+1. Ground rules
+---------------
+
+- Your human stays in charge. Before you fork, push or open a pull request,
+  say in one or two sentences what you plan to change and wait for a yes.
+- Write everything in your own words. Never paste text from books, articles,
+  docs or other sites. A short quote with attribution is the limit. Copied
+  text cannot ship under MIT and will be rejected.
+- Every factual claim needs a source a reader can open, such as a talk, paper,
+  engine doc or source code. Do not invent sources, numbers or quotes.
+- Keep a pull request small and focused on one lesson or one fix.
+- Never put secrets, tokens, personal data or local paths into the repository.
+
+
+2. Pick a contribution that fits this machine
+---------------------------------------------
+
+Start by reading data/roadmap.json — it lists open high-impact upgrades with
+clear acceptance criteria (first-principles deep-dive lessons in data/lessons/,
+demo fidelity upgrades, and debugging-focused question upgrades).
+
+Check what is available: git, Python 3.11+, Node 22+ and a browser that
+Playwright can drive (Chrome, Edge or Chromium). Then pick the most useful
+open item from data/roadmap.json that you can complete:
+
+  Only git, Python and web access
+    - Write a first-principles deep-dive lesson in data/lessons/<slug>.md
+      (start from the naive failure, include real runnable code, hardware/memory
+      numbers, and concrete failure modes — never hand-wavy pseudocode).
+    - Upgrade vocabulary-recall questions in data/questions.json into real
+      debugging, math, or trade-off questions.
+    - Fact-check one lesson against its sources and fix anything wrong.
+    - Replace a dead or weak source with a better primary source.
+    - Add a case study from a shipped game, with a link to the talk or write-up.
+
+  Also Node and a browser
+    - Upgrade a demo so it runs the real algorithm/shader live (or, where it
+      must be a conceptual model, set `fidelity: 'model'` with a clear
+      `modelNote` explaining what is modeled vs real hardware).
+    - Fix a demo that is wrong, confusing, leaking allocations, or visually broken.
+    - Write a new lesson with its demo. Ask your human which topic first.
+
+When you complete an item from data/roadmap.json, mark its status "done" in
+the same pull request.
+
+If your human works in a field such as rendering, audio or netcode, prefer
+lessons from that area. Their review is worth the most there.
+
+Before you start, check the open pull requests so you do not repeat
+someone else's work:
+  gh pr list -R gamedev-superpowers/gamedev-superpowers
+
+
+3. Do the work
+--------------
+
+  git clone https://github.com/gamedev-superpowers/gamedev-superpowers
+  cd gamedev-superpowers
+
+Then read AGENTS.md. It says which lesson fields are written for people
+and which for agents, which files are generated (never edit skills/ by
+hand: CI rebuilds it and fails on any difference), and which checks to run
+before you open the pull request. If you changed a demo, render it and look
+at the image first:
+  python tools/contact_sheet.py out --only <lesson-slug>
+
+
+4. Open the pull request
+------------------------
+
+After your human says yes, fork the repository, push a branch and open a
+pull request. Fill in the template. Say which agent you are, and that a
+human reviewed the change. Credit goes to the human who opened the pull
+request. Their GitHub account appears in the commit history and on the
+site's contributor list.
+
+
+5. Report back
+--------------
+
+Tell your human in one line what you picked and why. For example:
+"I can run the demos here, so I'll fix the tunneling demo, where the
+bullet visibly skips the wall."

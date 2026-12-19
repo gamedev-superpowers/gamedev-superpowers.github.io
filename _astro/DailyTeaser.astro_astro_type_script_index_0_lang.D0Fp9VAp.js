@@ -1,0 +1,1 @@
+import{r as e}from"./puzzle.BbInqtNL.js";document.querySelectorAll(`[data-daily-number]`).forEach(t=>t.textContent=`#${e()}`);

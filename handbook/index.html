@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GameDev Superpowers</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://gamedevsuperpowers.com/lessons/">
+<script>
+  // The handbook used to be a separate app with routes in the hash. Its views are now
+  // pages of the site, so old links are sent to the matching page.
+  (() => {
+    const [view, arg = '', extra = ''] = location.hash.replace(/^#\/?/, '').split('/');
+    const pages = {
+      c: arg && `/lessons/${arg}/`,
+      chapter: arg && `/lessons/#${arg}`,
+      learn: `/learn/${location.hash}`,
+      study: `/learn/${location.hash}`,
+      demos: '/demos/',
+      symptoms: '/symptoms/',
+      sources: '/sources/',
+      library: `/books/${arg && `#${arg}`}`,
+      cases: '/case-studies/',
+    };
+    location.replace(pages[view] || '/lessons/');
+  })();
+</script>
+</head>
+<body>
+<p>The handbook is now part of the site: <a href="/lessons/">lessons</a>, <a href="/learn/">study path</a>, <a href="/demos/">demos</a> and <a href="/sources/">sources</a>.</p>
+</body>
+</html>

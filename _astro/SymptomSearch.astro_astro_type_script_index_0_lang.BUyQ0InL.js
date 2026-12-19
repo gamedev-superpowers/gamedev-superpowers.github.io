@@ -1,0 +1,1 @@
+import{t as e}from"./symptom-search.Dm_Eh_au.js";document.querySelectorAll(`[data-symptoms]`).forEach(e);

@@ -1,0 +1,1 @@
+import{t as e}from"./pixel-kit.Y5E4rfPg.js";async function t(t){(await e(...t.dataset.scripts.split(` `),`demos/runner`)).mount(t,t.dataset.slug)}export{t};

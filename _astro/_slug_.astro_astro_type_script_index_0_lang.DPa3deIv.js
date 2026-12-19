@@ -1,0 +1,1 @@
+import{t as e}from"./lesson-demo.DTJWrIvP.js";import{t}from"./stage-banner.DG8kJNUB.js";var n=document.querySelector(`[data-case-detail]`);n.querySelectorAll(`[data-world-canvas]`).forEach(t),n.querySelectorAll(`canvas[data-demo]`).forEach(e);

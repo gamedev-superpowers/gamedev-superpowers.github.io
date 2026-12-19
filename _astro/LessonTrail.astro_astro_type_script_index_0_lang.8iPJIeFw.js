@@ -1,0 +1,1 @@
+import{t as e}from"./lesson-demo.DTJWrIvP.js";document.querySelectorAll(`canvas[data-demo]`).forEach(e);

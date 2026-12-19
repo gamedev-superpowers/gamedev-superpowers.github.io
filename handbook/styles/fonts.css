@@ -1,0 +1,12 @@
+@font-face {
+  font-family: "Host Grotesk Variable";
+  src: url("../fonts/host-grotesk.woff2") format("woff2");
+  font-weight: 300 800;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Departure Mono";
+  src: url("../fonts/departure-mono.woff2") format("woff2");
+  font-display: swap;
+}
