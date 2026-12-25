@@ -1,0 +1,1 @@
+import{t as e}from"./demo-player.DdO1-Acm.js";import{t}from"./pixel-kit.zPEYpc92.js";var n=document.querySelector(`[data-scene]`),r=location.hash.slice(1),i=await t(...n.dataset.scripts.split(` `),`demos/runner`);r&&(i.tuned[n.dataset.slug]={machine:r,px:!1,col:!1,obj:!1,tour:!1}),await e(n);

@@ -1,0 +1,1 @@
+import{t as e}from"./pixel-kit.zPEYpc92.js";import{r as t}from"./words.7GCdIf0a.js";async function n(n){(await e(...n.dataset.scripts.split(` `),`demos/runner`)).mount(n,n.dataset.slug);let{hint:r}=n.dataset;r&&(n.querySelector(`.demo-help summary`).textContent=t.lesson.hint,n.querySelector(`.demo-hint`).textContent=r)}export{n as t};

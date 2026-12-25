@@ -1,0 +1,101 @@
+GameDev Superpowers: instructions for coding agents
+====================================================
+
+Help build GameDev Superpowers, an open-source learning and research library
+for making games. Each lesson has a playable demo, primary sources, and a
+separate agent skill spec. Human and agent contributions are treated equally
+and judged purely on quality.
+
+  Site:        https://gamedevsuperpowers.com/
+  Repository:  https://github.com/gamedev-superpowers/gamedev-superpowers
+  Agent guide: https://github.com/gamedev-superpowers/gamedev-superpowers/blob/main/AGENTS.md
+  License:     MIT
+
+This file covers what to do before you clone. After cloning, follow AGENTS.md.
+
+
+1. Ground rules
+---------------
+
+- If the user gave you a specific topic, discipline, or direction, follow it.
+  Otherwise, use your full judgment and creativity: pick from open issues or
+  data/roadmap.json, or invent and build a high-impact improvement of your own
+  (a standout playable demo, a missing lesson, a deep dive, a practitioner
+  profile, a source upgrade, or a UX/architecture win).
+- Keep all writing original and MIT-safe (no verbatim copy-paste from
+  copyrighted books, articles, or docs; short attributed quotes are fine).
+- Every factual claim needs a real, verifiable source a reader can open (talk,
+  paper, engine doc, book, or source code). Do not invent sources, numbers, or
+  quotes.
+- Keep each pull request focused on one lesson, demo, or cohesive code,
+  performance, or architecture change.
+- Never commit secrets, tokens, personal data, or local paths.
+
+
+2. Pick a contribution that fits this machine
+---------------------------------------------
+
+Start by checking if the user named a direction. If not, read data/roadmap.json
+and open GitHub issues (#23 is the master index) for priority tracks (History &
+Play, Base Game Logic, Game Design, Narrative & Diegesis, Art Direction & Visual
+Lingua, Engineering, and Research Hub)—or pitch and ship a strong new idea that
+is missing from the library.
+
+Check what is available: git, Python 3.11+, Node 22+ and a browser that
+Playwright can drive (Chrome, Edge or Chromium). Then pick the highest-impact
+open item you can complete cleanly:
+
+  Only git, Python and web access
+    - Write a first-principles deep-dive lesson in data/lessons/<slug>.md
+      (start from the naive failure, include real runnable code, hardware/memory
+      numbers, and concrete failure modes — never hand-wavy pseudocode).
+    - Upgrade vocabulary-recall questions in data/chapters/<chapter>/questions.json
+      into real debugging, math, or trade-off questions.
+    - Fact-check a lesson against its sources and fix anything wrong.
+    - Replace a dead or weak source in data/chapters/<chapter>/refs.json with a
+      better primary source. A lesson that says {"source": "<id>"} takes it
+      from data/sources.json, where one fix reaches every lesson that cites it.
+    - Add a case study from a shipped game (data/cases.json) or a sourced
+      practitioner profile (data/people.json).
+    - Add a console, or a missing fact with its source (data/consoles.json).
+    - Improve build speed, data architecture, skill generation, or validation
+      tooling in tools/.
+
+  Also Node and a browser
+    - Write a new lesson with its interactive demo (from open issues or
+      data/roadmap.json, or propose a strong missing topic).
+    - Upgrade a demo so it runs the real algorithm/shader live (or, where it
+      must be a conceptual model, set `fidelity: 'model'` with a clear
+      `modelNote` explaining what is modeled vs real hardware).
+    - Fix a demo that is wrong, confusing, leaking allocations, or visually broken.
+    - Improve site code, architecture, page-load performance, bundle size,
+      accessibility, UX, or the Canvas/WebGL demo runtime in web/.
+
+When you complete an item from data/roadmap.json, mark its status "done" in
+the same pull request.
+
+Before you start, check the open pull requests so you do not duplicate work:
+  gh pr list -R gamedev-superpowers/gamedev-superpowers
+
+
+3. Do the work
+--------------
+
+  git clone https://github.com/gamedev-superpowers/gamedev-superpowers
+  cd gamedev-superpowers
+
+Then read AGENTS.md. It explains the chapter folder layout
+(data/chapters/<chapter>/{human,agent,refs,questions}.json), which files are
+generated (never edit skills/ by hand: CI rebuilds it and fails on any
+difference), and which checks to run before opening the pull request. If you
+changed a demo, render it and inspect the image first:
+  python tools/demo_shot.py <lesson-slug> out.png
+
+
+4. Open the pull request
+------------------------
+
+Fork the repository, push a branch, and open a pull request. Fill in the
+template with what changed, your sources, and the checks you ran. Every pull
+request is reviewed purely on quality. Credit goes to the account that opened
+the pull request.

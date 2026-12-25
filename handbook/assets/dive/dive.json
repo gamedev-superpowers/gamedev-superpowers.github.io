@@ -1,0 +1,200 @@
+{
+ "vertices": 37190,
+ "indices": 114624,
+ "scale": 8.0,
+ "eel": 11.0,
+ "parts": {
+  "torso": {
+   "start": 0,
+   "count": 15594,
+   "first": 0,
+   "vertices": 4636,
+   "joint": [
+    0.0,
+    0.86,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "head": {
+   "start": 15594,
+   "count": 8700,
+   "first": 4636,
+   "vertices": 2636,
+   "joint": [
+    0.0,
+    1.5,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "upper": {
+   "start": 24294,
+   "count": 2088,
+   "first": 7272,
+   "vertices": 490,
+   "joint": [
+    0.315,
+    1.285,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "fore": {
+   "start": 26382,
+   "count": 3108,
+   "first": 7762,
+   "vertices": 766,
+   "joint": [
+    0.36,
+    1.0,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "thigh": {
+   "start": 29490,
+   "count": 2484,
+   "first": 8528,
+   "vertices": 523,
+   "joint": [
+    0.145,
+    0.83,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "shin": {
+   "start": 31974,
+   "count": 4116,
+   "first": 9051,
+   "vertices": 910,
+   "joint": [
+    0.16,
+    0.48,
+    -0.01
+   ],
+   "size": 1.0
+  },
+  "bell": {
+   "start": 36090,
+   "count": 24792,
+   "first": 9961,
+   "vertices": 9552,
+   "joint": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "size": 2.0
+  },
+  "eel": {
+   "start": 60882,
+   "count": 21042,
+   "first": 19513,
+   "vertices": 8266,
+   "joint": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "size": 2.0
+  },
+  "arch": {
+   "start": 81924,
+   "count": 5808,
+   "first": 27779,
+   "vertices": 1032,
+   "joint": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "spire": {
+   "start": 87732,
+   "count": 5400,
+   "first": 28811,
+   "vertices": 987,
+   "joint": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "slab": {
+   "start": 93132,
+   "count": 6000,
+   "first": 29798,
+   "vertices": 1132,
+   "joint": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "stone": {
+   "start": 99132,
+   "count": 780,
+   "first": 30930,
+   "vertices": 198,
+   "joint": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "sponge": {
+   "start": 99912,
+   "count": 3264,
+   "first": 31128,
+   "vertices": 800,
+   "joint": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "fan": {
+   "start": 103176,
+   "count": 4914,
+   "first": 31928,
+   "vertices": 2652,
+   "joint": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "whip": {
+   "start": 108090,
+   "count": 3348,
+   "first": 34580,
+   "vertices": 1350,
+   "joint": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "size": 1.0
+  },
+  "kelp": {
+   "start": 111438,
+   "count": 3186,
+   "first": 35930,
+   "vertices": 1260,
+   "joint": [
+    0.0,
+    0.0,
+    -0.0
+   ],
+   "size": 1.0
+  }
+ }
+}

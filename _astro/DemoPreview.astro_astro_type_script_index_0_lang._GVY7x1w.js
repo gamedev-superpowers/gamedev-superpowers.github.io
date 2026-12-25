@@ -1,0 +1,1 @@
+import{n as e}from"./lesson-demo.iuqrIPNn.js";document.querySelectorAll(`.demo-preview > canvas`).forEach(e);

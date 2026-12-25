@@ -1,0 +1,118 @@
+{
+ "vertices": 32745,
+ "indices": 157872,
+ "wide": false,
+ "scale": 2.0,
+ "axles": [
+  1.22,
+  -1.22
+ ],
+ "track": 0.665,
+ "radius": 0.285,
+ "groups": {
+  "body.paint": {
+   "start": 0,
+   "count": 90507
+  },
+  "body.glass": {
+   "start": 90507,
+   "count": 6756
+  },
+  "body.trim": {
+   "start": 97263,
+   "count": 18030
+  },
+  "body.under": {
+   "start": 115293,
+   "count": 3081
+  },
+  "body.chrome": {
+   "start": 118374,
+   "count": 1308
+  },
+  "body.lens": {
+   "start": 119682,
+   "count": 2904
+  },
+  "body.amber": {
+   "start": 122586,
+   "count": 2256
+  },
+  "body.plate": {
+   "start": 124842,
+   "count": 264
+  },
+  "body.red": {
+   "start": 125106,
+   "count": 1128
+  },
+  "body.cabin": {
+   "start": 126234,
+   "count": 5076
+  },
+  "wheel.tire": {
+   "start": 131310,
+   "count": 5376
+  },
+  "wheel.rim": {
+   "start": 136686,
+   "count": 4224
+  },
+  "wheel.chrome": {
+   "start": 140910,
+   "count": 1728
+  },
+  "wheel.under": {
+   "start": 142638,
+   "count": 1596
+  },
+  "far.paint": {
+   "start": 144234,
+   "count": 2001
+  },
+  "far.glass": {
+   "start": 146235,
+   "count": 177
+  },
+  "far.trim": {
+   "start": 146412,
+   "count": 1995
+  },
+  "far.under": {
+   "start": 148407,
+   "count": 1776
+  },
+  "far.chrome": {
+   "start": 150183,
+   "count": 1098
+  },
+  "far.lens": {
+   "start": 151281,
+   "count": 156
+  },
+  "far.red": {
+   "start": 151437,
+   "count": 72
+  },
+  "far.amber": {
+   "start": 151509,
+   "count": 144
+  },
+  "far.cabin": {
+   "start": 151653,
+   "count": 1086
+  },
+  "far.tire": {
+   "start": 152739,
+   "count": 2898
+  },
+  "far.rim": {
+   "start": 155637,
+   "count": 2223
+  },
+  "far.plate": {
+   "start": 157860,
+   "count": 12
+  }
+ }
+}

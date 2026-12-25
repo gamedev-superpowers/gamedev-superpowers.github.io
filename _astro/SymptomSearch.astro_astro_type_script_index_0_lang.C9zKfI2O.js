@@ -1,0 +1,1 @@
+import{t as e}from"./symptom-search.D3SZ5I3z.js";document.querySelectorAll(`.layout[data-symptoms]`).forEach(e);
